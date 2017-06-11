@@ -46,3 +46,8 @@ The large timer, covering the whole screen, makes the lists inaccessible and so 
 * The play button starts the timer.
 * The pause button pauses the timer.  Pressing the play button again will cause the timer to continue from where it was paused.
 * The stop button stops the timer.  Pressing the play button again will cause the timer to start from zero.
+
+### Undo
+If you inadvertently take an action by mistake you can undo your action by pressing the **Undo** button.
+### Reset all
+Pressing the **Reset all** button returns all members to the left-hand column.
