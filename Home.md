@@ -17,3 +17,18 @@ The app initially has 3 fictitious committees: Committee 1, Committee 2, Committ
 2. Create list of committee members
 
    If back on the main screen, go to **Edit** then after the pop-up appears, choose the committee you want by clicking the downarrow to right of the current meeting name.  After choosing the committee from the second pop-up, click on the downarrow again to dismiss this pop-up.  In the first pop-up, edit the list of members.  When you tap in the main window of the pop-up the keyboard should appear. You will also have the ability to select, copy and paste by touching the screen.
+
+  When finished editing names of members, press **Save**.
+
+### Choose committee
+Press on **Meeting** and the app will display the committee that you select.
+
+### At a meeting
+1. Chairperson asks for those who want to speak
+
+   When a member indicates a wish to speak, move the members' name to the middle column: **Waiting to speak**.  To do this, either swipe the member's name to the right or press on the right angle-bracket.
+
+   If you need to change the order of those waiting to speak, press the re-order button to the right of the **Waiting to speak** column heading.  The member's names in this column can then be dragged into different positions.
+
+   You can also return a member's name to the left column by swiping it to the left or by pressing the angle-bracket to the left of the member's name.
+
