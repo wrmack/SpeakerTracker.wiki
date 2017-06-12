@@ -27,7 +27,7 @@ Each committee has fictitious members.
 ### At a meeting
 **1. Chairperson asks for those who want to speak**
 
-* When a member indicates a wish to speak, move the members' name to the middle column: **Waiting to speak**.  To do this, either swipe the member's name to the right or press on the right angle-bracket.
+* When a member indicates a wish to speak, move the members' name to the middle column: **Waiting to speak**.  To do this, either swipe the member's name to the right or press the angle-bracket to the right of the member's name.
 
 * If you need to change the order of those waiting to speak, press the re-order button to the right of the **Waiting to speak** column heading.  The member's names in this column can then be dragged into different positions.
 
