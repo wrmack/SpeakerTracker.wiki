@@ -3,8 +3,7 @@ Welcome to the SpeakerTracker wiki!
 ## How to...
 
 ### Set up Speaker Tracker
-The app initially has 3 fictitious committees: Committee 1, Committee 2, Committee 3.    
-Each committee has fictitious members.
+The app initially has 1 fictitious committee: Committee 1.    
 
 **1. Create your own committees**   
 
