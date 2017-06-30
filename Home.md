@@ -3,25 +3,25 @@ Welcome to the SpeakerTracker wiki!
 ## How to...
 
 ### Set up Speaker Tracker
-The app initially has 1 fictitious committee: Committee 1.    
+The app initially has 1 fictitious meeting: Committee 1.    
 
-**1. Create your own committees**   
+**1. Create your own meetings**   
 
-* Go to **Edit** then after the pop-up appears, click on the down-arrow to the right of the current meeting name.  A pop-up will give you the ability to:
-   * change committee names
-   * delete committees
-   * add committees
+* Click on the **Edit** button then after the 'Add and edit members' screen appears, click on the **Edit meetings** button to the right of the current meeting name.  A pop-up will give you the ability to:
+   * change meeting names
+   * delete meetings
+   * add meetings
 
-* When finished editing names, click **List** to check your changes then click on the down-arrow again.  Click on **Save** to save your changes.
+* When finished editing names, click **Done** to check your changes then click on the**Edit meetings** button again to dismiss the pop-up.  Click on **Save** to save your changes.
   
-**2. Create list of committee members**
+**2. Create list of meeting members**
 
-* If back on the main screen, go to **Edit** then after the pop-up appears, choose the committee you want by clicking the down-arrow to right of the current meeting name.  After choosing the committee from the second pop-up, click on the down-arrow again to dismiss this pop-up.  In the first pop-up, edit the list of members.  When you tap in the main window of the pop-up the keyboard should appear. You will also have the ability to select, copy and paste by touching the screen.
+* If back on the main screen, go to **Edit** then after the 'Add and edit members' screen appears, choose the meeting you want by clicking the **Edit meetings** button to the right of the current meeting name.  After choosing the meeting from the second pop-up, click on the **Edit meetings** button again to dismiss this pop-up.  Back in the 'Add and edit members' screen, edit the list of members.  When you tap in the text-box in this screen the keyboard should appear. You will also have the ability to select, copy and paste by using long presses.
 
 * When finished editing names of members, press **Save**.
 
-### Choose committee
-* Press on **Meeting** and the app will display the committee that you select.
+### Choose meeting
+* Press on **Meeting** and the app will display the meeting that you select.
 
 ### At a meeting
 **1. Chairperson asks for those who want to speak**
