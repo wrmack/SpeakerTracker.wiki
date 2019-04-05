@@ -35,10 +35,7 @@ If your meeting rules allow speakers to speak more than once, and you wish to ti
 
 ### Amendments
 
-If the member who is speaking moves an amendment, long press the member when finished speaking to commence \
-a debate on the amendment. All other members may speak to the amendment and are returned to the Remaining list. \
-Long press the final speaker to the amendment to close the amendment debate.  The main debate resumes. \
-Those members who have not already spoken in the main debate may speak. 
+If the member who is speaking moves an amendment, long press the member when finished speaking to commence a debate on the amendment. All other members may speak to the amendment and are returned to the Remaining list. Long press the final speaker to the amendment to close the amendment debate.  The main debate resumes. Those members who have not already spoken in the main debate may speak. 
 
 ## Timing speeches
 
