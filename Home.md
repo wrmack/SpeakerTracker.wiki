@@ -4,11 +4,11 @@ Go to setup and create an entity.  Then create members and meeting groups for th
 
 *Example:*
 
+```
 Entity:  My council
-
 Members:  Cr Member One, Cr Member Two, Cr Member Three
-
 Meeting groups:  Full council, Committee One, Committee Two
+```
 
 # Main screen
 ## The lists
