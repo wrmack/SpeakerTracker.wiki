@@ -2,4 +2,6 @@
 
 [Main screen](https://github.com/wrmack/SpeakerTracker/wiki#main-screen)
 
-[Set up](https://github.com/wrmack/SpeakerTracker/wiki#setup)
+[Setup](https://github.com/wrmack/SpeakerTracker/wiki#setup)
+
+[Reports](https://github.com/wrmack/SpeakerTracker/wiki#reports)
