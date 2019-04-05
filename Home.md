@@ -1,52 +1,110 @@
-Welcome to the SpeakerTracker wiki!
+# First time using the app
 
-## How to...
+Go to setup and create an entity.  Then create members and meeting groups for that entity.
 
-### Set up Speaker Tracker
-The app initially has 1 fictitious meeting: Committee 1.    
+*Example:*
 
-**1. Create your own meetings**   
+Entity:  My council
 
-* Click on the **Edit** button then after the 'Add and edit members' screen appears, click on the **Edit meetings** button to the right of the current meeting name.  A pop-up will give you the ability to:
-   * change meeting names
-   * delete meetings
-   * add meetings
+Members:  Cr Member One, Cr Member Two, Cr Member Three
 
-* When finished editing names, click **Done** to check your changes then click on the**Edit meetings** button again to dismiss the pop-up.  Click on **Save** to save your changes.
-  
-**2. Create list of meeting members**
+Meeting groups:  Full council, Committee One, Committee Two
 
-* If back on the main screen, go to **Edit** then after the 'Add and edit members' screen appears, choose the meeting you want by clicking the **Edit meetings** button to the right of the current meeting name.  After choosing the meeting from the second pop-up, click on the **Edit meetings** button again to dismiss this pop-up.  Back in the 'Add and edit members' screen, edit the list of members.  When you tap in the text-box in this screen the keyboard should appear. You will also have the ability to select, copy and paste by using long presses.
+# Main screen
+## The lists
+### Remaining list
+All members start here, in alphabetical order of last name.
 
-* When finished editing names of members, press **Save**.
+### Waiting list
+Members who have signalled their wish to speak are listed here.
+The meeting chair can see who is next to speak.  
+Members can be re-ordered by pressing the control at the top of the list and moving rows.
 
-### Choose meeting
-* Press on **Meeting** and the app will display the meeting that you select.
+### Speaking list
+Shows the members who have previously spoken in the debate and the member currently speaking.
+Moving a member from one list another
+Either swipe the member name or press the arrow. A member in the Speaking List cannot be moved between lists once the timer for the member is started.
 
-### At a meeting
-**1. Chairperson asks for those who want to speak**
+## Debates
 
-* When a member indicates a wish to speak, move the members' name to the middle column: **Waiting to speak**.  To do this, either swipe the member's name to the right or press the angle-bracket to the right of the member's name.
+### Speaking rules
 
-* If you need to change the order of those waiting to speak, press the re-order button to the right of the **Waiting to speak** column heading.  The member's names in this column can then be dragged into different positions.
+This app is based on the rule that speakers in a debate to a motion only speak once.  A speaker may propose an amendment to a motion being debated.  All members, whether they have already spoken to the main (original) motion or not, may speak to the amendment. 
+Once the amendment is dispensed with, only those speakers who have not already spoken to the main motion may continue to speak to it. 
+If your meeting rules allow speakers to speak more than once, and you wish to time a speaker who has already spoken once, long-press on the speaker and select the menu option to speak again. 
 
-* You can return a member's name to the left column by swiping it to the left or by pressing the angle-bracket to the left of the member's name.
+### Amendments
 
-**2. Member takes speaking turn**
+If the member who is speaking moves an amendment, long press the member when finished speaking to commence \
+a debate on the amendment. All other members may speak to the amendment and are returned to the Remaining list. \
+Long press the final speaker to the amendment to close the amendment debate.  The main debate resumes. \
+Those members who have not already spoken in the main debate may speak. 
 
-* The member's name can be moved to the **Spoken/speaking** column by swiping the name to the right or pressing on the angle-bracket to the right of the name.
+## Timing speeches
 
-* You can time the member's speech in two ways:
-  * press **Show timer** to show a clock which fills the whole screen
-  * use the small timer at the top right-hand corner of the screen
+### Timer
 
-* The large timer, covering the whole screen, makes the lists inaccessible and so may prefer the smaller timer.  You can switch between the two because they are synchronised.
+There is a clock at the top of the screen.  Pressing the full screen button shows a larger clock.  Both clocks are synced.  They display the same timing action.  When you press the play button next to a speaker's name, the play button is replaced by a clock.
 
-  * The play button starts the timer.
-  * The pause button pauses the timer.  Pressing the play button again will cause the timer to continue from where it was paused.
-  * The stop button stops the timer.  Pressing the play button again will cause the timer to start from zero.
+### To time a speaker you have options.
 
-### Undo
-If you inadvertently take an action by mistake you can undo your action by pressing the **Undo** button.
-### Reset all
-Pressing the **Reset all** button returns all members to the left-hand column.
+Press the play button for the top clock when the speaker commences.  The stop button stops the timer and when the play button is pressed again it starts from zero.  The pause button pauses the timer and when the play button is pressed again it resumes from where it was paused.
+To retain a display of each speaker's time, press the play button fnext to the speaker's name.  The play button will be replaced by the time. Press the clock next to speaker again to stop the timer, or press the stop button of the top clock.  The clock next to the speaker's name retains the time and is disabled so it cannot be restarted.
+
+## Recording debates
+
+### Meeting events
+
+When a meeting group comes together to have a meeting, we call this a 'meeting event'.  For the purposes of this app, a meeting event includes the name of the entity, the name of the group that is meeting (the 'meeting group'), the members of the meeting group and the date and time of the meeting.
+
+You can record and save all debates that take place at a meeting event as below.
+
+**Create the meeting event**
+
+    • Go to 'Setup'
+    • Select the 'Events' tab
+    • Select the 'Entity'
+    • Select the 'Meeting group'
+    • Press the '+' button
+    • Set the date and time, press 'Save'
+
+**Setup the meeting to record the meeting event**
+
+    • Go to 'Speakers' (the main window for tracking speakers at a meeting)
+    • Open the slide-out panel 'Meeting setup'
+    • Ensure 'Entity' and 'Meeting group' are correct
+    • Enable 'Create a record of this meeting'
+    • Select the 'Meeting event' from the pop-up
+    • Close the slide-out panel
+
+Note: the pop-up will display only the meeting events for the selected Entity / Meeting group
+A red recording icon will now be visible.
+
+**Record the meeting event**
+
+Press the pencil icon at the top of the 'Spoken / Speaking' table to add a note for the current debate, \
+for example to identify which item in the agenda the debate relates to.
+After each debate is completed, press the 'Save debate' button to save the debate and start a new one.
+When the meeting event is over, save the final debate and, in the slide-out panel, turn off the switch 'Create a record of this meeting'.
+
+# Setup
+## Entities
+
+Add an entity and give it a name.  You can also edit the name of an existing entity.
+
+## Members
+
+Select an entity and add members, or edit existing members.
+
+## Meeting groups
+
+Select an entity and add meeting groups.  For each meeting group assign members from the entity's members.
+You can also edit existing meeting groups.
+
+## Events
+
+Select an entity and a meeting group and create a meeting event which can be used when recording debates. You can also edit existing events.
+
+# Reports
+
+Select an entity and meeting group to view reports of meeting events that have been recorded. Select a report to view it.  You are able to airdrop it, email it, save it, print it or open it in another app.
