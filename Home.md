@@ -108,6 +108,7 @@ Select an entity and meeting group to view reports of meeting events that have b
 
 # App info
 Source code: [https://github.com/wrmack/SpeakerTracker](https://github.com/wrmack/SpeakerTracker)
+
 Developer: [Warwick McNaughton](https://wrmack.github.io), [warwick.mcnaughton@gmail.com](warwick.mcnaughton@gmail.com)
 
 #### Privacy statement
