@@ -105,3 +105,10 @@ Select an entity and a meeting group and create a meeting event which can be use
 # Reports
 
 Select an entity and meeting group to view reports of meeting events that have been recorded. Select a report to view it.  You are able to airdrop it, email it, save it, print it or open it in another app.
+
+# App info
+
+Developer: [Warwick McNaughton](https://wrmack.github.io), [warwick.mcnaughton@gmail.com](warwick.mcnaughton@gmail.com)
+
+#### Privacy statement
+The app does not use personal information for any purpose other than the purpose of tracking speakers at meetings and keeping a record of this.  The personal information used for tracking speakers comprises members' names and speaking times.  This information is normally part of the record of a formal meeting.
