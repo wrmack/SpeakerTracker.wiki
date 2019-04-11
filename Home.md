@@ -107,7 +107,7 @@ Select an entity and a meeting group and create a meeting event which can be use
 Select an entity and meeting group to view reports of meeting events that have been recorded. Select a report to view it.  You are able to airdrop it, email it, save it, print it or open it in another app.
 
 # App info
-
+Source code: [https://github.com/wrmack/SpeakerTracker](https://github.com/wrmack/SpeakerTracker)
 Developer: [Warwick McNaughton](https://wrmack.github.io), [warwick.mcnaughton@gmail.com](warwick.mcnaughton@gmail.com)
 
 #### Privacy statement
