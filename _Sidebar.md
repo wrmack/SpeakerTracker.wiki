@@ -5,3 +5,5 @@
 [Setup](https://github.com/wrmack/SpeakerTracker/wiki#setup)
 
 [Reports](https://github.com/wrmack/SpeakerTracker/wiki#reports)
+
+[App info](https://github.com/wrmack/SpeakerTracker/wiki#app-info)
