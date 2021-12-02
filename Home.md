@@ -31,11 +31,11 @@ Either swipe the member name or press the arrow. A member in the Speaking List c
 
 This app is based on the rule that speakers in a debate to a motion only speak once.  A speaker may propose an amendment to a motion being debated.  All members, whether they have already spoken to the main (original) motion or not, may speak to the amendment. 
 Once the amendment is dispensed with, only those speakers who have not already spoken to the main motion may continue to speak to it. 
-If your meeting rules allow speakers to speak more than once, and you wish to time a speaker who has already spoken once, long-press on the speaker and select the menu option to speak again. 
+If your meeting rules allow speakers to speak more than once, and you wish to time a speaker who has already spoken once, long-press on the speaker (right-click if using Mac app) and select the menu option to speak again. 
 
 ### Amendments
 
-If the member who is speaking moves an amendment, long press the member when finished speaking to commence a debate on the amendment. All other members may speak to the amendment and are returned to the Remaining list. Long press the final speaker to the amendment to close the amendment debate.  The main debate resumes. Those members who have not already spoken in the main debate may speak. 
+If the member who is speaking moves an amendment, long press the member when finished speaking to commence a debate on the amendment (right-click if using Mac app). All other members may speak to the amendment and are returned to the Remaining list. Long press (right-click on Mac app) the final speaker to the amendment to close the amendment debate.  The main debate resumes. Those members who have not already spoken in the main debate may speak. 
 
 ## Timing speeches
 
@@ -46,7 +46,7 @@ There is a clock at the top of the screen.  Pressing the full screen button show
 ### To time a speaker you have options.
 
 Press the play button for the top clock when the speaker commences.  The stop button stops the timer and when the play button is pressed again it starts from zero.  The pause button pauses the timer and when the play button is pressed again it resumes from where it was paused.
-To retain a display of each speaker's time, press the play button fnext to the speaker's name.  The play button will be replaced by the time. Press the clock next to speaker again to stop the timer, or press the stop button of the top clock.  The clock next to the speaker's name retains the time and is disabled so it cannot be restarted.
+To retain a display of each speaker's time, press the play button next to the speaker's name. When the speaking has finished speaking, press the stop button.  The clock next to the speaker's name retains the time and is disabled so it cannot be restarted.
 
 ## Recording debates
 
@@ -62,17 +62,17 @@ You can record and save all debates that take place at a meeting event as below.
     • Select the 'Events' tab
     • Select the 'Entity'
     • Select the 'Meeting group'
-    • Press the '+' button
+    • Press the 'Add' button
     • Set the date and time, press 'Save'
 
 **Setup the meeting to record the meeting event**
 
     • Go to 'Speakers' (the main window for tracking speakers at a meeting)
-    • Open the slide-out panel 'Meeting setup'
+    • Press 'Meeting setup'
     • Ensure 'Entity' and 'Meeting group' are correct
-    • Enable 'Create a record of this meeting'
+    • Enable 'Record speaking times for this meeting'
     • Select the 'Meeting event' from the pop-up
-    • Close the slide-out panel
+    • Press Done
 
 Note: the pop-up will display only the meeting events for the selected Entity / Meeting group
 A red recording icon will now be visible.
@@ -81,8 +81,8 @@ A red recording icon will now be visible.
 
 Press the pencil icon at the top of the 'Spoken / Speaking' table to add a note for the current debate, \
 for example to identify which item in the agenda the debate relates to.
-After each debate is completed, press the 'Save debate' button to save the debate and start a new one.
-When the meeting event is over, save the final debate and, in the slide-out panel, turn off the switch 'Create a record of this meeting'.
+After each debate is completed, press the 'Save this debate' button to save the debate and start a new one.
+When the meeting event is over, press 'Save this debate' followed by "End this meeting".
 
 # Setup
 ## Entities
